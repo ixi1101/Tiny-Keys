@@ -1,0 +1,18 @@
+# macOS local files
+.DS_Store
+
+# Generated CMake/Xcode build output
+build/
+build-release/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+xcuserdata/
+DerivedData/
+
+# Generated release artifacts
+dist/
+
+# Local nested-repository artifact from the app name.
+Tiny Keys/

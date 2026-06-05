@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title">
+  <title>TinyKeys icon</title>
+  <rect width="1024" height="1024" fill="#fff"/>
+  <g fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M322 466V307c0-66 41-104 110-112 74-9 126 10 165 73l35 56c30 48 65 70 119 80 33 6 51 31 51 76v14h-95" stroke-width="36"/>
+    <rect x="294" y="478" width="436" height="161" rx="31" stroke-width="36"/>
+    <path d="M315 481h394" stroke-width="48"/>
+    <path d="M345 659v20h2v-20" stroke-width="36"/>
+    <path d="M676 659v20h2v-20" stroke-width="36"/>
+    <path d="M360 493v126M398 493v126M436 493v126M474 493v126M512 493v126M550 493v126M588 493v126M626 493v126M664 493v126" stroke-width="6"/>
+  </g>
+  <g fill="#000">
+    <rect x="348" y="494" width="23" height="70" rx="5"/>
+    <rect x="386" y="494" width="23" height="70" rx="5"/>
+    <rect x="462" y="494" width="23" height="70" rx="5"/>
+    <rect x="500" y="494" width="23" height="70" rx="5"/>
+    <rect x="538" y="494" width="23" height="70" rx="5"/>
+    <rect x="614" y="494" width="23" height="70" rx="5"/>
+    <rect x="652" y="494" width="23" height="70" rx="5"/>
+    <text x="512" y="842" font-family="Arial Black, Arial, sans-serif" font-size="150" font-weight="900" text-anchor="middle">TinyKeys</text>
+  </g>
+</svg>
